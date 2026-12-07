@@ -20,7 +20,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: trumand1/portfolio-essay-archive
-          ref: 65fa919e59ccda75d1f092e2e0db3c59d7666bf2
+          ref: 6d9b7974193b93f9e1e9003681831eb93520df79
           ssh-key: ${{ secrets.ESSAY_ARCHIVE_DEPLOY_KEY }}
           path: .private-essay-archive
       - name: Stage the approved public essay
